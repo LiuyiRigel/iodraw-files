@@ -70,6 +70,9 @@
         <mxCell id="aJ2EMeLdcRL1jXKZnzIr-22" value="&lt;b style=&quot;font-size: 13px;&quot;&gt;关节0&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=default;fontSize=13;" vertex="1" parent="1">
           <mxGeometry x="754" y="897" width="60" height="30" as="geometry" />
         </mxCell>
+        <mxCell id="aJ2EMeLdcRL1jXKZnzIr-23" value="&lt;b style=&quot;font-size: 13px;&quot;&gt;关节2&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=default;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="930" y="790" width="60" height="30" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
