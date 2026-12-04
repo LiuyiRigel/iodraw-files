@@ -19,8 +19,8 @@
         <mxCell id="aJ2EMeLdcRL1jXKZnzIr-5" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;吸盘式末端执行器&lt;/b&gt;&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=none;" vertex="1" parent="1">
           <mxGeometry x="2560" y="250" width="290" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="aJ2EMeLdcRL1jXKZnzIr-6" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;吸盘式末端执行器&lt;/b&gt;&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=none;" vertex="1" parent="1">
-          <mxGeometry x="2570" y="260" width="290" height="60" as="geometry" />
+        <mxCell id="aJ2EMeLdcRL1jXKZnzIr-6" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;虚拟边界&lt;/b&gt;&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="2910" y="440" width="290" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
