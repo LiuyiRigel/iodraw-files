@@ -85,6 +85,9 @@
         <mxCell id="aJ2EMeLdcRL1jXKZnzIr-27" value="&lt;b style=&quot;font-size: 13px;&quot;&gt;关节5&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=default;fontSize=13;" vertex="1" parent="1">
           <mxGeometry x="900" y="340" width="60" height="30" as="geometry" />
         </mxCell>
+        <mxCell id="aJ2EMeLdcRL1jXKZnzIr-28" value="&lt;font style=&quot;font-size: 13px;&quot; face=&quot;Times New Roman&quot;&gt;&lt;b style=&quot;font-size: 13px;&quot;&gt;连杆2&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=default;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="920" y="260" width="60" height="30" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
