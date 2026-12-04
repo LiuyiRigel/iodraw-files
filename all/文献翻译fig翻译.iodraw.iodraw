@@ -52,7 +52,7 @@
         <mxCell id="aJ2EMeLdcRL1jXKZnzIr-16" value="&lt;font size=&quot;1&quot; face=&quot;Times New Roman&quot; style=&quot;&quot;&gt;&lt;b style=&quot;font-size: 12px;&quot;&gt;连杆5&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=default;" vertex="1" parent="1">
           <mxGeometry x="20" y="280" width="50" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="aJ2EMeLdcRL1jXKZnzIr-17" value="Text" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+        <mxCell id="aJ2EMeLdcRL1jXKZnzIr-17" value="&lt;b&gt;关节&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
           <mxGeometry x="1055" y="228" width="50" height="30" as="geometry" />
         </mxCell>
       </root>
