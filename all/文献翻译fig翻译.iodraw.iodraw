@@ -37,8 +37,8 @@
         <mxCell id="aJ2EMeLdcRL1jXKZnzIr-11" value="&lt;font size=&quot;1&quot; face=&quot;Times New Roman&quot; style=&quot;&quot;&gt;&lt;b style=&quot;font-size: 12px;&quot;&gt;连杆1&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=default;" vertex="1" parent="1">
           <mxGeometry x="-40" y="670" width="50" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="aJ2EMeLdcRL1jXKZnzIr-12" value="&lt;font size=&quot;1&quot; face=&quot;Times New Roman&quot; style=&quot;&quot;&gt;&lt;b style=&quot;font-size: 13px;&quot;&gt;连杆0&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=default;" vertex="1" parent="1">
-          <mxGeometry x="-140" y="797" width="60" height="30" as="geometry" />
+        <mxCell id="aJ2EMeLdcRL1jXKZnzIr-12" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 12px;&quot;&gt;&lt;b style=&quot;font-size: 12px;&quot;&gt;连杆0&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=default;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="-140" y="797" width="50" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
